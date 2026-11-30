@@ -1,0 +1,23 @@
+{
+  "name": "jenkins-allure",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CandelaFrancisconiTorres/jenkins-allure.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/CandelaFrancisconiTorres/jenkins-allure/issues"
+  },
+  "homepage": "https://github.com/CandelaFrancisconiTorres/jenkins-allure#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}
